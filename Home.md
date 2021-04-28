@@ -13,3 +13,10 @@ Steps for the project implementation and execution:
 4. Create a data frame of the data and perform pre-processing steps.
 5. Once data is cleaned store the structured data into PostgreSQL.
 6. Merge all the 4 datasets on the basis of year,and perform combined visualization on the data.
+
+
+Group members and categories worked on:
+1. Aryan Rajput - Spotify Music Dataset.
+2. Aditya Kumar Singh - RAWG Video Games Dataset.
+3. Javed Mohammed - NYT Books Dataset.  
+4. Priyanka Ashok Sujgure - TMDb Movies Dataset.
